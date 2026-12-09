@@ -566,34 +566,16 @@ Setup Steps:
 
 ---
 
-# Dual-Host Topology (Website + App)
+# Shared Backend for Web and Android
 
-WebChat runs **two backend instances** of the same codebase, because the website and the Android app have different OAuth and transport constraints.
+WebChat runs one Render backend deployed from `main`. Both clients share its API and Socket.IO service.
 
-```text
-Website (webchat.qzz.io)
-   │  relative /api  →  Vercel reverse proxy (vercel.json)
-   ▼
-Website backend (https://<website-backend-host>)
-   GOOGLE_CALLBACK_URL = https://webchat.qzz.io/api/auth/google/callback
+| Client | HTTP API | Socket.IO |
+| --- | --- | --- |
+| Website | Relative `/api` requests go through the Vercel rewrite to `https://api.example.com/api`. The `/health` rewrite goes to the same backend. | Connects directly to `https://api.example.com`. |
+| Android | Uses the absolute URL `https://api.example.com/api`. | Connects directly to `https://api.example.com`. |
 
-Android app
-   │  absolute URLs (no proxy on device)
-   ▼
-App backend (https://<app-backend-host>)
-   GOOGLE_CALLBACK_URL = https://<app-backend-host>/api/auth/google/callback
-```
-
-Rules:
-
-```text
-· vercel.json must proxy /api and /health to the WEBSITE backend
-· The app's .env.mobile must point at the APP backend (absolute URLs)
-· Each backend's GOOGLE_CALLBACK_URL must be registered with Google
-· The socket has no proxy — the app must address the backend host directly
-```
-
-> Getting these crossed produces a Google `redirect_uri_mismatch` during sign-in. Always confirm the proxy target matches the registered callback.
+Replace `api.example.com` with the shared backend host. Register one Google OAuth callback for both clients: `https://webchat.qzz.io/api/auth/google/callback`. Android sign-in also uses this callback before returning to the app.
 
 ---
 

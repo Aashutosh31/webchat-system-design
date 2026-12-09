@@ -96,7 +96,7 @@ export function Footer() {
             </a>
           </p>
           <p className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /> v1.0.0 · Real-time social mesh
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /> v1.0.1 · Real-time social mesh
           </p>
         </div>
       </div>
