@@ -20,8 +20,8 @@ import {
 
 export const LINKS = {
   live: 'https://webchat.qzz.io',
-  apk: 'https://github.com/Aashutosh31/webchat-system-design/releases/download/v1.0.0/webchat.apk',
-  release: 'https://github.com/Aashutosh31/webchat-system-design/releases/tag/v1.0.0',
+  apk: 'https://github.com/Aashutosh31/webchat-system-design/releases/latest/download/webchat.apk',
+  release: 'https://github.com/Aashutosh31/webchat-system-design/releases/latest',
   repo: 'https://github.com/Aashutosh31/webchat-system-design',
   author: 'https://github.com/Aashutosh31',
   arc: 'https://arcaiproject.qzz.io/',

@@ -45,13 +45,13 @@ WebChat ships as a **native, installable Android application** — not a mobile 
 
 <div align="center">
 
-<a href="https://github.com/Aashutosh31/webchat-system-design/releases/download/v1.0.0/webchat.apk">
-  <img src="https://img.shields.io/badge/Download%20APK-WebChat%20v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download the WebChat Android APK" />
+<a href="https://github.com/Aashutosh31/webchat-system-design/releases/latest/download/webchat.apk">
+  <img src="https://img.shields.io/badge/Download%20APK-WebChat-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download the WebChat Android APK" />
 </a>
 
-**→ [Download `webchat.apk`](https://github.com/Aashutosh31/webchat-system-design/releases/download/v1.0.0/webchat.apk)** · [Release page](https://github.com/Aashutosh31/webchat-system-design/releases/tag/v1.0.0)
+**→ [Download `webchat.apk`](https://github.com/Aashutosh31/webchat-system-design/releases/latest/download/webchat.apk)** · [Release page](https://github.com/Aashutosh31/webchat-system-design/releases/latest)
 
-`Package: io.qzz.webchat` · `Android 7.0+ (API 24)` · `v1.0.0` · signed release build
+`Package: io.qzz.webchat` · `Android 7.0+ (API 24)` · `v1.0.1` · signed release build
 
 Full documentation → **[MOBILE.md](./MOBILE.md)**
 
@@ -217,7 +217,7 @@ The application architectural details are divided across standard engineering sp
 * 🗄️ **[DATABASE.md](./DATABASE.md)** — Mongoose data validation models, strategic indexing boundaries, and mapping arrays.
 * 🛡️ **[SECURITY.md](./SECURITY.md)** — Cryptographic cryptographic paradigms, access gates, and anti-tamper configurations.
 * 📱 **[MOBILE.md](./MOBILE.md)** — Android application, build & release pipeline, native OAuth hand-off, and mobile security model.
-* 🚀 **[DEPLOYMENT.md](./DEPLOYMENT.md)** — Local setup, Docker, production deployment, and the dual-host (web + app) topology.
+* 🚀 **[DEPLOYMENT.md](./DEPLOYMENT.md)** — Local setup, Docker, production deployment, and the shared backend for web and Android.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2f81f7,50:22d3ee,100:6366f1&height=3" width="100%"/>
 

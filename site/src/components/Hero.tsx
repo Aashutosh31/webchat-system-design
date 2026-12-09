@@ -86,7 +86,7 @@ export function Hero() {
           <span className="text-slate-700">•</span>
           <span>free to use</span>
           <span className="text-slate-700">•</span>
-          <span>v1.0.0 APK</span>
+          <span>v1.0.1 APK</span>
         </motion.div>
       </div>
 

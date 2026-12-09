@@ -14,23 +14,23 @@ The Android app is a first-class client — it is not a wrapper around a mobile 
 
 ### 📲 Install WebChat for Android
 
-<a href="https://github.com/Aashutosh31/webchat-system-design/releases/download/v1.0.0/webchat.apk">
+<a href="https://github.com/Aashutosh31/webchat-system-design/releases/latest/download/webchat.apk">
   <img src="https://img.shields.io/badge/Download-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
 </a>
 
-**Latest APK:** [`webchat.apk`](https://github.com/Aashutosh31/webchat-system-design/releases/download/v1.0.0/webchat.apk)
-**Release page:** [webchat-system-design → Releases → v1.0.0](https://github.com/Aashutosh31/webchat-system-design/releases/tag/v1.0.0)
+**Latest APK:** [`webchat.apk`](https://github.com/Aashutosh31/webchat-system-design/releases/latest/download/webchat.apk)
+**Release page:** [webchat-system-design → Latest GitHub release](https://github.com/Aashutosh31/webchat-system-design/releases/latest)
 
 </div>
 
 | Property | Value |
 | --- | --- |
 | Package ID | `io.qzz.webchat` |
-| Version | `1.0.0` (versionCode `2`) |
+| Version | `1.0.1` (versionCode `8`) |
 | Min Android | API 24 (Android 7.0) |
 | Target Android | API 36 |
 | Format | Universal release APK (signed) |
-| Size | ~1.4 MB |
+| Size | ~1.39 MB |
 
 > The badge/link above always resolves to the newest Android build attached to the GitHub Release. When a new APK is published, upload it to the release and this document will keep pointing at it.
 
@@ -111,7 +111,7 @@ Consequences that shape the rest of the design:
                MongoDB Atlas      Redis             Cloudinary      LiveKit
 ```
 
-The app talks to a dedicated backend host (for example, `api.example.com`) because the WebView has no reverse proxy in front of it. See [DEPLOYMENT.md](./DEPLOYMENT.md) for the dual-host topology.
+The app connects directly to the same backend as the website using absolute HTTPS and WSS URLs. See [DEPLOYMENT.md](./DEPLOYMENT.md#shared-backend-for-web-and-android) for the deployment topology.
 
 ---
 

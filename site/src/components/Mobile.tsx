@@ -77,7 +77,7 @@ export function Mobile() {
                 <img src="/chat.png" alt="WebChat app icon" className="h-14 w-14 rounded-xl" />
                 <div className="min-w-[8rem] flex-1">
                   <div className="font-bold text-white">WebChat for Android</div>
-                  <div className="text-xs text-slate-400">v1.0.0 · 1.4 MB · Android 7.0+</div>
+                  <div className="text-xs text-slate-400">v1.0.1 · 1.39 MB · Android 7.0+</div>
                 </div>
                 <a href={LINKS.apk} className="btn-primary">
                   <HiOutlineArrowDownTray className="h-5 w-5" /> Download APK
