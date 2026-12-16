@@ -41,7 +41,7 @@
 
 ## 📲 WebChat for Android
 
-WebChat ships as a **native, installable Android application** — not a mobile web wrapper. The full product (messaging, communities, feed, stories, voice/video, AI) runs inside a hardened Capacitor WebView with a native Google-OAuth hand-off.
+WebChat is an installable Android app built with Capacitor. It runs the WebChat frontend in a WebView and uses a native hand-off for Google sign-in.
 
 <div align="center">
 
@@ -112,7 +112,7 @@ The system operates as a distributed monolithic cluster managed under tight infr
 * **Deduplicated Reports**: One open report per reporter per target prevents report spam.
 * **Moderation Review Queue**: Admin-gated reporting endpoints for review and action.
 
-### Native Android Application
+### Android App
 * **Installable APK**: Signed release builds distributed directly from GitHub Releases.
 * **Bundled Secure Shell**: Capacitor WebView on a local `https://` origin — no remote code, allowlisted navigation.
 * **Native OAuth Hand-off**: Custom-tab Google sign-in exchanged for a session via a single-use code; no tokens in URLs.
